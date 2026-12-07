@@ -1,0 +1,14 @@
+{
+  "appId": "com.rishav.aegis2028",
+  "appName": "Aegis 2028",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#000000"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#38bdf8"
+    }
+  }
+}
